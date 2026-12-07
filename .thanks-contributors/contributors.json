@@ -1,6 +1,6 @@
 {
   "thanks-contributors": "1.1.0",
-  "count": 44,
+  "count": 46,
   "display": {
     "sort_pinned": [],
     "sort_by": "recent_commits",
@@ -12,8 +12,8 @@
       "name": "Sunrisepeak",
       "email": null,
       "login": "Sunrisepeak",
-      "contributions": 2931,
-      "recent_commits": 2860
+      "contributions": 2969,
+      "recent_commits": 2898
     },
     {
       "name": "FrozenLemonTee",
@@ -26,15 +26,15 @@
       "name": "ZheFeng7110",
       "email": null,
       "login": "ZheFeng7110",
-      "contributions": 71,
-      "recent_commits": 71
+      "contributions": 72,
+      "recent_commits": 72
     },
     {
       "name": "FarnaHerry",
       "email": null,
       "login": "FarnaHerry",
-      "contributions": 61,
-      "recent_commits": 61
+      "contributions": 62,
+      "recent_commits": 62
     },
     {
       "name": "helantianshen",
@@ -42,6 +42,13 @@
       "login": "helantianshen",
       "contributions": 35,
       "recent_commits": 35
+    },
+    {
+      "name": "Shinonome-Ryoko14",
+      "email": null,
+      "login": "Shinonome-Ryoko14",
+      "contributions": 14,
+      "recent_commits": 14
     },
     {
       "name": "yspbwx2010",
@@ -63,13 +70,6 @@
       "login": "tz12323",
       "contributions": 13,
       "recent_commits": 13
-    },
-    {
-      "name": "Shinonome-Ryoko14",
-      "email": null,
-      "login": "Shinonome-Ryoko14",
-      "contributions": 11,
-      "recent_commits": 11
     },
     {
       "name": "julixian",
@@ -212,6 +212,13 @@
       "recent_commits": 1
     },
     {
+      "name": "dreamyloong2005",
+      "email": null,
+      "login": "dreamyloong2005",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
       "name": "HalfAnElephant",
       "email": null,
       "login": "HalfAnElephant",
@@ -271,6 +278,13 @@
       "name": "topshihun",
       "email": null,
       "login": "topshihun",
+      "contributions": 1,
+      "recent_commits": 1
+    },
+    {
+      "name": "weiwei201906",
+      "email": null,
+      "login": "weiwei201906",
       "contributions": 1,
       "recent_commits": 1
     },
@@ -424,7 +438,7 @@
       ]
     },
     "mcpp-community/mcpp": {
-      "count": 13,
+      "count": 14,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -460,6 +474,10 @@
         },
         {
           "name": "Donggon-sys",
+          "email": null
+        },
+        {
+          "name": "dreamyloong2005",
           "email": null
         },
         {
@@ -525,10 +543,14 @@
       ]
     },
     "mcpp-community/mcpp-plugins": {
-      "count": 2,
+      "count": 3,
       "contributors": [
         {
           "name": "Sunrisepeak",
+          "email": null
+        },
+        {
+          "name": "Shinonome-Ryoko14",
           "email": null
         },
         {
@@ -1034,7 +1056,7 @@
       ]
     },
     "mcpplibs/mcpp-index": {
-      "count": 18,
+      "count": 19,
       "contributors": [
         {
           "name": "Sunrisepeak",
@@ -1107,6 +1129,10 @@
         {
           "name": "hiykhello",
           "email": null
+        },
+        {
+          "name": "weiwei201906",
+          "email": null
         }
       ]
     },
@@ -1147,6 +1173,15 @@
       ]
     },
     "mcpplibs/miniaudio-m": {
+      "count": 1,
+      "contributors": [
+        {
+          "name": "Sunrisepeak",
+          "email": null
+        }
+      ]
+    },
+    "mcpplibs/mwrap": {
       "count": 1,
       "contributors": [
         {
